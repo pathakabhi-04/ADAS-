@@ -1,0 +1,25 @@
+# Ignore datasets & large files
+dataset/
+phase2_videos/
+runs/
+pretrained/
+
+# Ignore environment
+venv/
+
+# Ignore CSV outputs
+*.csv
+
+# Ignore videos
+*.mp4
+*.avi
+
+# Ignore cache
+__pycache__/
+*.pyc
+
+# Ignore logs
+*.log
+
+# Ignore system files
+.DS_Store
